@@ -1,4 +1,4 @@
-ARG BASE_CONTAINER=buildpack-deps:latest
+ARG BASE_CONTAINER=buildpack-deps:bookworm
 FROM $BASE_CONTAINER
 # Define the label for this image
 LABEL maintainer="IBM PoC"
